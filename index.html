@@ -4,26 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./style.css">
-    <title>Document</title>
+    <title>Ob-havo Ma'lumoti</title>
 </head>
 <body>
-   <h2> city weather</h2>
-    <div>
-        <h2>enter a locatoin for weather informatoin </h2>
-   <input type="text" placeholder="city Name" id="inp">
-   <button id="btn">search</button>
- </div>
-    <form class="form" action="">
-    <div>
-     <div id="img"></div>
-        
-        <h2 id="cityName"> city name</h2>
-        <h1 id="tempur">temp  c</h1>
-        
+    <h1>Ob-havo Ma'lumoti</h1>
+    
+    <div class="search-container">
+        <h2>Shahar nomini kiriting</h2>
+        <div class="search-box">
+            <input type="text" placeholder="Shahar nomi" id="inp">
+            <button id="btn">Qidirish</button>
+        </div>
     </div>
- 
-   </form>
-   <script src="./app.js"></script>
+    
+    <div class="weather-card">
+        <div id="img"></div>
+        <h2 id="cityName">Shaharni tanlang</h2>
+        <h1 id="tempur">--°C</h1>
+        <div id="weather-details">
+        </div>
+    </div>
+    
+    <script src="./app.js"></script>
     <script src="./main.js"></script>
 </body>
 </html>
